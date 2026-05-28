@@ -1,0 +1,6 @@
+sleep_hours,sleep_consistency,screen_time,exercise_minutes,study_hours,focus_time,tasks_completed,breaks,stress_level
+7.5,Regular,4,30,5,4,6,3,Low
+6.0,Irregular,7,10,6,3,4,5,High
+8.0,Regular,3,45,4,3.5,5,2,Low
+5.5,Irregular,8,0,7,2.5,3,6,High
+6.5,Regular,5,20,6,4,5,4,Medium
